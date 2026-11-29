@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" role="img" aria-labelledby="t">
+  <title id="t">GitHub Stats</title>
+  <rect x="1" y="1" width="898" height="70" rx="20" fill="#F4F0E8" stroke="#E8D8C5" stroke-width="1.5"/>
+  <circle cx="46" cy="36" r="21" fill="#D97757"/>
+  <g transform="translate(46 36)"><rect x="-10" y="0" width="5" height="10" rx="1" fill="#FFFFFF"/><rect x="-2.5" y="-9" width="5" height="19" rx="1" fill="#FFFFFF"/><rect x="5" y="-4" width="5" height="14" rx="1" fill="#FFFFFF"/></g>
+  <text x="84" y="45" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#244C46">GitHub Stats</text>
+  <line x1="291" y1="36" x2="674" y2="36" stroke="#E8D8C5" stroke-width="2" stroke-linecap="round"/>
+  <text x="866" y="41" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15" fill="#5F6B65">updated automatically</text>
+  <g transform="translate(687.95 36) rotate(-25) scale(0.42)" opacity="0.8"><path d="M0 0 C 10 -14, 30 -14, 40 0 C 30 14, 10 14, 0 0 Z" fill="#5E8C7E"/><path d="M2 0 L 36 0" stroke="#F4F0E8" stroke-width="1.2" opacity="0.7"/></g>
+  <g transform="translate(687.95 36) rotate(30) scale(0.36)" opacity="0.7"><path d="M0 0 C 10 -14, 30 -14, 40 0 C 30 14, 10 14, 0 0 Z" fill="#D97757"/><path d="M2 0 L 36 0" stroke="#F4F0E8" stroke-width="1.2" opacity="0.7"/></g>
+</svg>
